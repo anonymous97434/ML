@@ -1,0 +1,10 @@
+# Program 2: Introduce sci-kit-learn as a machine learning library.
+print("=== Introduction to Scikit-learn (Sklearn) ===")
+print("Scikit-learn is a robust and widely used machine learning library for Python.")
+print("It provides tools for statistical modeling including:")
+print(" - Supervised Learning algorithms (Linear Regression, SVM, Decision Trees, etc.)")
+print(" - Unsupervised Learning algorithms (Clustering, PCA, etc.)")
+print(" - Cross Validation (checking model accuracy on unseen data)")
+print(" - Clustering (grouping unlabeled data)")
+print("\nInstallation Command:")
+print("  pip install -U scikit-learn")
