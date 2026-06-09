@@ -33,4 +33,4 @@ new_data = np.array([[size, bedrooms]])
 predicted_price = model.predict(new_data)
 
 # Display result
-print("Predicted price for the house: {predicted_price[0]:")
+print(f"Predicted price for the house: {predicted_price[0]:,.2f}")
